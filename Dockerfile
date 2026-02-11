@@ -5,3 +5,7 @@ RUN apt-get update && apt-get install -y \
 WORKDIR /workspace
 COPY . .
 CMD ["bash", "setup.sh"]
+
+
+# Security Fix by BuildGuard
+USER nonroot
